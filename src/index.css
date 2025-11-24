@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body{
+  font-family: "Gilory";
+ }
+
+ ::selection{
+    color: rgba(232, 145, 47);
+ }
